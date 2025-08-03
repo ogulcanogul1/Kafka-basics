@@ -1,0 +1,12 @@
+package com.learning.kafka.email.notification.microservice.error;
+
+public class NotRetryableException extends  RuntimeException{
+
+    public NotRetryableException(String message) {
+        super(message);
+    }
+
+    public NotRetryableException(Throwable cause) {
+        super(cause);
+    }
+}
